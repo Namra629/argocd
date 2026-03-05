@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://gitlab.com/rasheednamra232/argocd.git
     targetRevision: HEAD
-    path: overlays/dev   # 👈 VERY IMPORTANT
+    path: overlays/dev   
   destination:
     server: https://kubernetes.default.svc
     namespace: dev
